@@ -1,0 +1,9 @@
+{
+  "name": "abap-conventions",
+  "version": "1.1.0",
+  "description": "Quy chuẩn phát triển ABAP (S/4HANA on-premise): skill naming/coding/structure/workflow, lệnh /abap-new, /abap-review, /abap-fs-audit, agent abap-reviewer, hook linter tự chạy khi ghi file .abap.",
+  "author": {
+    "name": "SAP Development Team"
+  },
+  "keywords": ["abap", "sap", "s4hana", "naming-convention", "code-review"]
+}
