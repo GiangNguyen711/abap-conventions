@@ -1,0 +1,17 @@
+{
+  "description": "Chạy linter quy chuẩn ABAP sau mỗi lần Claude ghi/sửa file .abap",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${CLAUDE_PLUGIN_ROOT}/scripts/abap-lint.ps1\"",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}
