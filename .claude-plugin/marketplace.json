@@ -1,0 +1,20 @@
+{
+  "name": "abap-dev",
+  "owner": {
+    "name": "SAP Development Team"
+  },
+  "metadata": {
+    "description": "Plugin Claude Code cho phát triển SAP ABAP theo quy chuẩn của đội.",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "abap-conventions",
+      "source": "./plugins/abap-conventions",
+      "description": "Quy chuẩn phát triển ABAP: naming convention, cấu trúc 3 file, coding rules, quy trình FS → deploy, bài học kỹ thuật, linter tự động.",
+      "version": "1.1.0",
+      "category": "development",
+      "keywords": ["abap", "sap", "s4hana", "naming-convention", "code-review"]
+    }
+  ]
+}
